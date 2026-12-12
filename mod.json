@@ -1,0 +1,48 @@
+{
+	"geode": "6.1.0",
+	"gd": {
+		"android": "2.2091"
+	},
+	"version": "v1.1.0",
+	"id": "yourname.mobile-keybinds",
+	"name": "Mobile Keybinds",
+	"developer": "yourname",
+	"description": "Custom on-screen keybinds for mobile, inspired by the old Custom Keybinds mod. Bluetooth keyboard keys can be bound too.",
+	"tags": [
+		"utility",
+		"interface",
+		"customization"
+	],
+	"settings": {
+		"enabled": {
+			"type": "bool",
+			"name": "Show Buttons In Levels",
+			"description": "Show your custom buttons while playing a level.",
+			"default": true
+		},
+		"opacity": {
+			"type": "int",
+			"name": "Button Opacity",
+			"description": "Opacity of the on-screen buttons while playing.",
+			"default": 120,
+			"min": 10,
+			"max": 255,
+			"control": {
+				"input": true,
+				"slider": true
+			}
+		},
+		"scale": {
+			"type": "float",
+			"name": "Global Button Scale",
+			"description": "Multiplier applied on top of each button's own size.",
+			"default": 1.0,
+			"min": 0.5,
+			"max": 2.0,
+			"control": {
+				"input": true,
+				"slider": true
+			}
+		}
+	}
+}
